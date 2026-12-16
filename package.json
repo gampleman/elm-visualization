@@ -37,7 +37,7 @@
     "netlify-plugin-cache": "^1.0.3"
   },
   "overrides": {
-    "cross-spawn": "^7.0.6"
+    "cross-spawn": "^7.1.2"
   },
   "dependencies": {
     "elm": "0.19.3-0",
